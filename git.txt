@@ -1,1 +1,2 @@
 Hello I'm using git.
+It's a git session.
